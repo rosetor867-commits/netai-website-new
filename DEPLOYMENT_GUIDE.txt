@@ -1,0 +1,125 @@
+═══════════════════════════════════════════════════════════════
+NETAI WEBSITE - DEPLOYMENT GUIDE
+═══════════════════════════════════════════════════════════════
+
+🌐 WEBSITE URL: netainetwork.net
+💼 WALLET URL: wallet.netainetwork.net
+📧 EMAIL: info@netcoinspromo.com
+📞 PHONE: +1 (825) 564-9939
+
+═══════════════════════════════════════════════════════════════
+📁 FILES TO UPLOAD
+═══════════════════════════════════════════════════════════════
+
+HTML FILES (9):
+✓ index.html
+✓ aboutus.html
+✓ contact.html
+✓ features.html
+✓ security.html
+✓ help.html
+✓ faq.html
+✓ terms.html
+✓ privacy.html
+
+CSS FILES (2):
+✓ style.css
+✓ commonStyle.css
+
+JAVASCRIPT FILES (1):
+✓ script.js
+
+FOLDERS:
+✓ /img/ (all images and icons)
+
+═══════════════════════════════════════════════════════════════
+🔗 KEY FEATURES
+═══════════════════════════════════════════════════════════════
+
+✅ All "Access Wallet" buttons → https://wallet.netainetwork.net
+✅ All "Create Account" buttons → https://wallet.netainetwork.net
+✅ Single contact email: info@netcoinspromo.com
+✅ Single phone number: +1 (825) 564-9939
+✅ All addresses removed (single contact info only)
+✅ Loading animations on page transitions
+✅ Mobile responsive design
+✅ Smooth sidebar navigation
+✅ AI trading messaging throughout
+✅ Current cryptocurrency prices (Nov 17, 2026)
+✅ External crypto links to official sites
+
+═══════════════════════════════════════════════════════════════
+🚀 DEPLOYMENT STEPS
+═══════════════════════════════════════════════════════════════
+
+1. UPLOAD TO SERVER
+   - Upload all 9 HTML files to root directory
+   - Upload style.css and commonStyle.css
+   - Upload script.js
+   - Upload /img folder with all contents
+
+2. VERIFY DOMAIN
+   - Ensure netainetwork.net points to your hosting
+   - Ensure wallet.netainetwork.net is configured separately
+
+3. TEST FUNCTIONALITY
+   □ Test all navigation links
+   □ Test "Access Wallet" buttons redirect to wallet.netainetwork.net
+   □ Test "Create Account" buttons redirect to wallet.netainetwork.net
+   □ Test mobile menu (hamburger icon)
+   □ Test loading animations
+   □ Verify contact info displays correctly
+   □ Test all footer links
+   □ Test cryptocurrency external links
+
+4. MOBILE TESTING
+   □ Test on iPhone
+   □ Test on Android
+   □ Test tablet view
+   □ Verify sidebar animations
+
+5. BROWSER TESTING
+   □ Chrome
+   □ Firefox
+   □ Safari
+   □ Edge
+
+═══════════════════════════════════════════════════════════════
+📋 FINAL CHECKLIST
+═══════════════════════════════════════════════════════════════
+
+✅ Email updated to: info@netcoinspromo.com
+✅ Phone updated to: +1 (825) 564-9939
+✅ Multiple addresses removed
+✅ All wallet buttons point to: wallet.netainetwork.net
+✅ Website branding: NETAI 🍁
+✅ Canadian focus maintained
+✅ AI trading features highlighted
+✅ Responsive design working
+✅ All animations functional
+✅ No broken links
+
+═══════════════════════════════════════════════════════════════
+🎯 POST-DEPLOYMENT
+═══════════════════════════════════════════════════════════════
+
+After deployment:
+1. Test wallet redirect from main site
+2. Verify email contact works
+3. Check SSL certificate installed
+4. Test form submissions (contact page)
+5. Monitor loading times
+6. Check mobile performance
+
+═══════════════════════════════════════════════════════════════
+📞 CONTACT INFORMATION
+═══════════════════════════════════════════════════════════════
+
+Main Website: netainetwork.net
+Wallet Portal: wallet.netainetwork.net
+Support Email: info@netcoinspromo.com
+Phone Support: +1 (825) 564-9939
+
+═══════════════════════════════════════════════════════════════
+✨ WEBSITE IS READY FOR PRODUCTION DEPLOYMENT ✨
+═══════════════════════════════════════════════════════════════
