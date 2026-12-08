@@ -1,126 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact NETAI 🍁 - Get in Touch</title>
-    <link rel="stylesheet" href="./commonStyle.css">
-    <link rel="stylesheet" href="style.css">
-
-    <script src="https://kit.fontawesome.com/aa7454d09f.js" crossorigin="anonymous"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | NETAI</title>
+    <meta name="description" content="Contact the NETAI team by email, phone or the contact form.">
+    <link rel="canonical" href="https://netainetwork.net/contact.html">
+    <meta name="theme-color" content="#0A0D18">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NETAI">
+    <meta property="og:title" content="Contact | NETAI">
+    <meta property="og:description" content="Contact the NETAI team by email, phone or the contact form.">
+    <meta property="og:url" content="https://netainetwork.net/contact.html">
+    <meta property="og:image" content="https://netainetwork.net/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=1">
 </head>
 <body>
-    <!-- Loading Animation -->
-    <div id="loadingOverlay" class="loading-overlay">
-        <div class="loading-spinner"></div>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <div id="logo">
-            <a href="./index.html">
-                <h2 class="logo-text">NETAI 🍁</h2>
-                </a>
-        </div>
-        <ul class="nav" id="nav">
-            <ul class="navLogo">
-                <a href="./index.html">
-                    <h2 class="logo-text">NETAI 🍁</h2>
-                </a>
-            </ul>
-            <li class="nav-link"><a href="./index.html">Home</a></li>
-            <li class="nav-link"><a href="./features.html">Features</a></li>
-            <li class="nav-link"><a href="./contact.html">Contact</a></li>
-            <li class="nav-link"><a href="https://wallet.netainetwork.net" target="_blank" class="wallet-link">Access Wallet</a></li>
-        </ul>
-        <div id="barContainer">
-            <i id="bar" class="fa-solid fa-bars"></i>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="features.html">Features</a></li>
+                    <li><a class="nav-link" href="security.html">Security</a></li>
+                    <li><a class="nav-link" href="aboutus.html">About</a></li>
+                    <li><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="icon-open"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span><span class="icon-close"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
         </div>
     </header>
 
-    <!-- Contact form -->
-    <section class="gridSection contactSection">
-        <div class="contactformContainer">
-            <h1 class="sectionHeader">Contact NETAI</h1>
-            <form action="#" class="contactForm">
-                <div>
-                    <input type="text" name="" id="" placeholder="Full Name" class="contactInput">
-                    <input type="text" name="" id="" placeholder="Email Address" class="contactInput">
-                </div>                               
-                <textarea name="" id="" cols="30" rows="5" placeholder="How can we help you?" class="contactInput"></textarea>
-                <button type="submit" class="btn primaryBtn contactBtn">Send Message</button>
-            </form>
-        </div>
-        <div class="sectionPic bouncepic contactPic" id="sectionPic">
-            <img src="./img/contact-img.png" alt="">
+    <main id="main">
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="kicker">Contact</span>
+            <h1>Get in touch.</h1>
+            <p>Send us a message and we&rsquo;ll get back to you.</p>
         </div>
     </section>
 
-    <h1 class="addressHeader">Get in Touch</h1>
-    <div class="address">
-        <div class="eachAddress">
-            <h1>Contact Information</h1>
-            <p>Phone: +1 (825) 564-9939</p>
-            <p>Email: info@netcoinspromo.com</p>
-            <p>Website: netainetwork.net</p>
-        </div>
-    </div>
-
-    <!-- footer -->
-    <footer>
-        <div class="joinSection">
-            <div class="joinDesc">
-                <h1 class="sectionHeader">Ready to Start?</h1>
-                <p class="sectionPara">
-                    Join NETAI today and take control of your cryptocurrency portfolio. Create your account and start managing your digital assets securely.
-                </p>
+    <section class="section">
+        <div class="container contact-grid">
+            <div class="form-card">
+                <h2>Send a message</h2>
+                <form id="contact-form" data-to="info@netcoinspromo.com" novalidate>
+                    <div class="field">
+                        <label for="name">Full name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="name-err">
+                        <div class="error" id="name-err">Please enter your name.</div>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="email-err">
+                        <div class="error" id="email-err">Please enter a valid email address.</div>
+                    </div>
+                    <div class="field">
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us a little about your question" required aria-describedby="message-err"></textarea>
+                        <div class="error" id="message-err">Please write a short message (at least 10 characters).</div>
+                    </div>
+                    <button class="btn btn-primary btn-lg btn-block" type="submit">Send message</button>
+                    <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                    <noscript><p class="form-status">Please email us directly at info@netcoinspromo.com.</p></noscript>
+                </form>
+                <p style="margin-top:18px;font-size:.875rem;color:var(--dim)">For your security, never include your password or full account details in a message.</p>
             </div>
-            <button class="btn primaryBtn" onclick="window.location.href='https://wallet.netainetwork.net'">CREATE ACCOUNT</button>
-        </div>
 
-        <div class="footerlinksContainer">
-            <div class="footerAboutus">
-                <h2 class="logo-text" style="font-size: 1.5rem; font-weight: bold;">NETAI 🍁</h2>
-                <p class="darkPara">Your trusted Canadian cryptocurrency wallet platform. Manage your digital assets securely with bank-level protection and instant transfers.
-                </p>
-                <div class="footersociallinkContainer">
-                    <img class="sociallink" src="./img/fabook-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/twitter-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/inkedin-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/whatsapp-icon-white.svg" alt="">
+            <div>
+                <ul class="info-list">
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><div><small>Email</small><a href="mailto:info@netcoinspromo.com">info@netcoinspromo.com</a></div></li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><small>Phone</small><a href="tel:+18255649939">+1 (825) 564-9939</a></div></li>
+                    <li><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span><div><small>Website</small><a href="index.html">netainetwork.net</a></div></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+                    <p>A Canadian-dollar crypto wallet. Buy and sell, lock balances and withdraw, all in one place.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Product</h2>
+                    <ul>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="security.html">Security</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="help.html">Help center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Company</h2>
+                    <ul>
+                        <li><a href="aboutus.html">About NETAI</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                        <li><a href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="terms.html">Terms of service</a></li>
+                        <li><a href="privacy.html">Privacy policy</a></li>
+                    </ul>
                 </div>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Company</h1>
-                <a href="./aboutus.html" class="eachLink">About NETAI</a>
-                <a href="./features.html" class="eachLink">Features</a>
-                <a href="./security.html" class="eachLink">Security</a>
-                <a href="./contact.html" class="eachLink">Contact Us</a>
+            <div class="footer-legal">
+                <p>Cryptocurrency values can rise and fall quickly, and you can lose some or all of your money. Nothing on this site is financial, investment or tax advice.</p>
+                <p>&copy; <span data-year>2026</span> NETAI. All rights reserved. Made in Canada.</p>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Support</h1>
-                <a href="./help.html" class="eachLink">Help Center</a>
-                <a href="./faq.html" class="eachLink">FAQ</a>
-                <a href="./terms.html" class="eachLink">Terms of Service</a>
-                <a href="./privacy.html" class="eachLink">Privacy Policy</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Cryptocurrencies</h1>
-                <a href="https://bitcoin.org" target="_blank" class="eachLink">Bitcoin (BTC)</a>
-                <a href="https://ethereum.org" target="_blank" class="eachLink">Ethereum (ETH)</a>
-                <a href="https://tether.to" target="_blank" class="eachLink">Tether (USDT)</a>
-                <a href="https://www.binance.com/en/bnb" target="_blank" class="eachLink">Binance Coin (BNB)</a>
-            </div>
-        </div>
-
-        <div class="footerCopyright">
-             <p>&copy; 2026 NETAI 🍁 - Your Digital Crypto Portfolio. All rights reserved. Made in Canada.</p>
         </div>
     </footer>
 
-    <script src="./script.js"></script>    
+    <script src="js/site.js" defer></script>
 </body>
 </html>

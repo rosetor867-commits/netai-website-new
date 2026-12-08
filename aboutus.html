@@ -1,295 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About NETAI 🍁 - Canadian Cryptocurrency Wallet</title>
-    <link rel="stylesheet" href="./commonStyle.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/aa7454d09f.js" crossorigin="anonymous"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About NETAI</title>
+    <meta name="description" content="NETAI is a Canadian-dollar crypto wallet built to be clear, simple and accountable. Learn what we offer and how to reach us.">
+    <link rel="canonical" href="https://netainetwork.net/aboutus.html">
+    <meta name="theme-color" content="#0A0D18">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NETAI">
+    <meta property="og:title" content="About NETAI">
+    <meta property="og:description" content="NETAI is a Canadian-dollar crypto wallet built to be clear, simple and accountable. Learn what we offer and how to reach us.">
+    <meta property="og:url" content="https://netainetwork.net/aboutus.html">
+    <meta property="og:image" content="https://netainetwork.net/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=1">
 </head>
 <body>
-    <!-- Loading Animation -->
-    <div id="loadingOverlay" class="loading-overlay">
-        <div class="loading-spinner"></div>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header -->
-     <header>
-        <div id="logo">
-            <a href="./index.html">
-               <h2 class="logo-text">NETAI 🍁</h2>
-            </a>
-        </div>
-        <ul class="nav" id="nav">
-            <ul class="navLogo">
-                <a href="./index.html">
-                    <h2 class="logo-text">NETAI 🍁</h2>
-                </a>
-            </ul>
-            <li class="nav-link"><a href="./index.html">Home</a></li>
-            <li class="nav-link"><a href="./features.html">Features</a></li>
-            <li class="nav-link"><a href="./contact.html">Contact</a></li>
-            <li class="nav-link"><a href="https://wallet.netainetwork.net" target="_blank" class="wallet-link">Access Wallet</a></li>
-        </ul>
-        <div id="barContainer">
-            <i id="bar" class="fa-solid fa-bars"></i>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="features.html">Features</a></li>
+                    <li><a class="nav-link" href="security.html">Security</a></li>
+                    <li><a class="nav-link" href="aboutus.html" aria-current="page">About</a></li>
+                    <li><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="icon-open"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span><span class="icon-close"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
         </div>
     </header>
 
-    <!-- aboutus hero  -->
-    <section class="gridSection">
-        <div class="sectionDesc aboutusDesc">
-            <h1 class="headline">
-                About NETAI
-            </h1>
-            <p class="sub-headline">
-                NETAI is your trusted Canadian cryptocurrency platform featuring AI-powered trading technology. Our intelligent system analyzes markets and executes trades automatically, helping your portfolio grow while you focus on what matters most.
-            </p>
-        </div>
-        <div class="sectionPic bouncepic aboutusPic" id="sectionPic">
-            <img src="./img/about-hero.png" alt="">
+    <main id="main">
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="kicker">About NETAI</span>
+            <h1>A clear, Canadian-dollar crypto wallet with AI trading.</h1>
+            <p>NETAI makes it straightforward to buy crypto, lock funds with AI-powered portfolio optimization, and move money out when you need it.</p>
         </div>
     </section>
 
-    <!-- About us status -->
-    <div class="statusContainer">
-        <div class="status">
-            <h1><b>1000+</b> Users</h1>
-            <p>Trusted by thousands of Canadians to manage their digital assets.</p>
-        </div>
-
-        <div class="status">
-            <h1><b>CA$10M+</b> Secured</h1>
-            <p>Over 10 million Canadian dollars in cryptocurrency secured on our platform.</p>
-        </div>
-
-        <div class="status">
-            <h1><b>24/7</b> Support</h1>
-            <p>Round-the-clock customer support to help you whenever you need it.</p>
-        </div>
-    </div>
-
-    <div class="services">
-        <div class="aboutusimgContainer">
-            <img src="./img/about-image-1.jpg" alt="">
-            <img src="./img/about-image-2.jpg" alt="">
-        </div>
-
-        <div class="offers">
-            <div class="eachOffer">
-                <img src="./img/fast-forward-icon-white.svg" alt="">
-                <div class="offerDesc">
-                    <h1>AI Trading System</h1>
-                    <p>Our proprietary algorithms continuously monitor market conditions and execute strategic trades to optimize your portfolio performance.</p>
-                </div>
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">What we believe</span>
+                <h2>Three principles behind the product.</h2>
             </div>
-
-            <div class="eachOffer">
-                <img src="./img/support-agent-icon-white.svg" alt="">
-                <div class="offerDesc">
-                    <h1>Lock & Grow</h1>
-                    <p>Simply lock your funds for a chosen period and let our AI handle the trading. Watch your portfolio grow automatically.</p>
-                </div>
+            <div class="grid grid-3">
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Canadian dollars first</h3><p>Everything is priced and reported in CAD, so you always know what you&rsquo;re spending and what you hold.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></div><h3>Plain, published terms</h3><p>Fees and limits are listed on our website. We&rsquo;d rather you read them first than be surprised later.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Accountable by design</h3><p>Withdrawals are reviewed, staff actions are logged, and every balance change appears in your history.</p></article>
             </div>
-
-            <div class="eachOffer">
-                <img src="./img/progress-warning-icon-white.svg" alt="">
-                <div class="offerDesc">
-                    <h1>Withdraw Anytime</h1>
-                    <p>Maintain full access to your funds. Withdraw your balance along with returns whenever you choose, with complete transparency.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Play Video -->
-       <section class="videoSection">
-            <h1 class="videoSectionHeader">Intelligent Trading</h1>
-           <div class="videoContainer">
-            <div class="video">
-                <img src="./img/about-video.jpg" class="thumbnail" alt="">
-                <img src="./img/video-play-icon-white.svg" class="playIcon" alt="">
-            </div>
-            <p>
-            NETAI leverages cutting-edge AI technology to provide automated 
-            cryptocurrency trading services. Our system works continuously, 
-            analyzing market data and executing trades designed to help grow 
-            your portfolio. Lock your funds with confidence, knowing that 
-            advanced algorithms are working to optimize your returns. With 
-            transparent reporting and flexible withdrawal options, you stay 
-            in control of your investment journey.
-            </p>
-           </div>
-       </section>
-
-       <!-- Carousel -->
-    <section class="teamSection">
-        <h1 class="sectionHeader">Our Team</h1>
-        <div class="carouselContainer">
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-1.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Rebecca Walters</h1>
-                    <p class="position">UI UX Designer</p>
-                </div>
-
-            </div>
-    
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-2.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Richard Taylor</h1>
-                    <p class="position">Developer</p>
-                </div>
-            </div>
-    
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-3.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Bertha Earley</h1>
-                    <p class="position">Content writer</p>
-                </div>
-            </div>
-    
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-1.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Rebecca Walters</h1>
-                    <p class="position">UI UX Designer</p>
-                </div>
-
-            </div>
-    
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-2.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Richard Taylor</h1>
-                    <p class="position">Developer</p>
-                </div>
-            </div>
-    
-            <div class="eachCarousel eachTeam">
-                <div class="teamPic">
-                    <img src="./img/team-image-3.jpg" alt="">
-                    <div class="teamSocialLink">
-                        <img src="./img/Facebook_black.svg" alt="">
-                        <img src="./img/Vimeo_black.svg" alt="">
-                        <img src="./img/Twitter_black.svg" alt="">
-                        <img src="./img/Instagram_black.svg" alt="">
-                    </div>
-                </div>
-                <div class="teamDesc">
-                    <h1 class="teamName">Bertha Earley</h1>
-                    <p class="position">Content writer</p>
-                </div>
-            </div>
-        </div>
-        <div class="carouselIndicator">
-            <div class="indicator activeIndicator" onclick="slideCarousel(0)"></div>
-            <div class="indicator" onclick="slideCarousel(1)"></div>
-            <div class="indicator" onclick="slideCarousel(2)"></div>
-            <div class="indicator" onclick="slideCarousel(3)"></div>
-            <div class="indicator" onclick="slideCarousel(4)"></div>
-            <div class="indicator" onclick="slideCarousel(5)"></div>
         </div>
     </section>
 
-    <!-- footer -->
-    <footer>
-        <div class="joinSection">
-            <div class="joinDesc">
-                <h1 class="sectionHeader">Ready to Start?</h1>
-                <p class="sectionPara">
-                    Join NETAI today and take control of your cryptocurrency portfolio. Create your account and start managing your digital assets securely.
-                </p>
+    <section class="section section--alt" aria-labelledby="today-title">
+        <div class="container split">
+            <div>
+                <span class="kicker">What NETAI offers today</span>
+                <h2 id="today-title">One wallet, four things done well.</h2>
+                <p class="lead">We&rsquo;re focused on a small set of features and doing them clearly.</p>
             </div>
-            <button class="btn primaryBtn" onclick="window.location.href='https://wallet.netainetwork.net'">CREATE ACCOUNT</button>
+            <ul class="checklist">
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Trade</strong> Bitcoin, Ethereum, Tether and BNB in CAD.</span></li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Lock</strong> balances for 30, 60 or 90 days with AI-powered portfolio optimization.</span></li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Send</strong> money to other NETAI users by email.</span></li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Withdraw</strong> by bank transfer, Interac or crypto.</span></li>
+            </ul>
         </div>
+    </section>
 
-        <div class="footerlinksContainer">
-            <div class="footerAboutus">
-                <h2 class="logo-text" style="font-size: 1.5rem; font-weight: bold;">NETAI 🍁</h2>
-                <p class="darkPara">Your trusted Canadian cryptocurrency wallet platform. Manage your digital assets securely with bank-level protection and instant transfers.
-                </p>
-                <div class="footersociallinkContainer">
-                    <img class="sociallink" src="./img/fabook-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/twitter-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/inkedin-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/whatsapp-icon-white.svg" alt="">
+    <section class="section" aria-labelledby="touch-title">
+        <div class="container">
+            <div class="section-head">
+                <h2 id="touch-title">Get in touch</h2>
+                <p>Questions about NETAI? We&rsquo;re happy to help.</p>
+            </div>
+            <p><a class="btn btn-primary btn-lg" href="contact.html">Contact us <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+        </div>
+    </section>
+
+    </main>
+
+
+    <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container">
+            <div class="cta-inner">
+                <div>
+                    <h2 id="cta-title">Ready to open your wallet?</h2>
+                    <p>Create an account in a minute and see how NETAI works.</p>
+                </div>
+                <div class="cta-actions">
+                    <a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a class="btn btn-ghost btn-lg" href="faq.html">Read the FAQ</a>
                 </div>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Company</h1>
-                <a href="./aboutus.html" class="eachLink">About NETAI</a>
-                <a href="./features.html" class="eachLink">Features</a>
-                <a href="./security.html" class="eachLink">Security</a>
-                <a href="./contact.html" class="eachLink">Contact Us</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Support</h1>
-                <a href="./help.html" class="eachLink">Help Center</a>
-                <a href="./faq.html" class="eachLink">FAQ</a>
-                <a href="./terms.html" class="eachLink">Terms of Service</a>
-                <a href="./privacy.html" class="eachLink">Privacy Policy</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Cryptocurrencies</h1>
-                <a href="https://bitcoin.org" target="_blank" class="eachLink">Bitcoin (BTC)</a>
-                <a href="https://ethereum.org" target="_blank" class="eachLink">Ethereum (ETH)</a>
-                <a href="https://tether.to" target="_blank" class="eachLink">Tether (USDT)</a>
-                <a href="https://www.binance.com/en/bnb" target="_blank" class="eachLink">Binance Coin (BNB)</a>
-            </div>
         </div>
+    </section>
 
-        <div class="footerCopyright">
-             <p>&copy; 2026 NETAI 🍁 - Your Digital Crypto Portfolio. All rights reserved. Made in Canada.</p>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+                    <p>A Canadian-dollar crypto wallet. Buy and sell, lock balances and withdraw, all in one place.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Product</h2>
+                    <ul>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="security.html">Security</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="help.html">Help center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Company</h2>
+                    <ul>
+                        <li><a href="aboutus.html">About NETAI</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                        <li><a href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="terms.html">Terms of service</a></li>
+                        <li><a href="privacy.html">Privacy policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-legal">
+                <p>Cryptocurrency values can rise and fall quickly, and you can lose some or all of your money. Nothing on this site is financial, investment or tax advice.</p>
+                <p>&copy; <span data-year>2026</span> NETAI. All rights reserved. Made in Canada.</p>
+            </div>
         </div>
     </footer>
-    
-    <script src="./script.js"></script>
+
+    <script src="js/site.js" defer></script>
 </body>
 </html>

@@ -1,339 +1,225 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NETAI 🍁 - Your Digital Crypto Portfolio</title>
-    <link rel="stylesheet" href="./commonStyle.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/aa7454d09f.js" crossorigin="anonymous"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NETAI | Crypto and Canadian dollars, in one wallet</title>
+    <meta name="description" content="Buy and sell Bitcoin, Ethereum, Tether and BNB in Canadian dollars. Lock your balance and let AI trading help grow your portfolio. Withdraw by bank transfer, Interac or crypto.">
+    <link rel="canonical" href="https://netainetwork.net/">
+    <meta name="theme-color" content="#0A0D18">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NETAI">
+    <meta property="og:title" content="NETAI | Crypto and Canadian dollars, in one wallet">
+    <meta property="og:description" content="Buy and sell Bitcoin, Ethereum, Tether and BNB in Canadian dollars. Lock your balance and let AI trading help grow your portfolio. Withdraw by bank transfer, Interac or crypto.">
+    <meta property="og:url" content="https://netainetwork.net/">
+    <meta property="og:image" content="https://netainetwork.net/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=1">
 </head>
-<body class="index-page">
-    <!-- Loading Animation -->
-    <div id="loadingOverlay" class="loading-overlay">
-        <div class="loading-spinner"></div>
-    </div>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <div id="logo">
-            <a href="./index.html">
-                <h2 class="logo-text">NETAI 🍁</h2>
-            </a>
-        </div>
-        <ul class="nav" id="nav">
-            <ul class="navLogo">
-                <a href="./index.html">
-                    <h2 class="logo-text">NETAI 🍁</h2>
-               </a>
-            </ul>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
 
-            <li class="nav-link"><a href="./index.html">Home</a></li>
-            <li class="nav-link"><a href="./features.html">Features</a></li>
-            <li class="nav-link"><a href="./contact.html">Contact</a></li>
-            <li class="nav-link"><a href="https://wallet.netainetwork.net" target="_blank" class="wallet-link">Access Wallet</a></li>
-        </ul>
-        <div id="barContainer">
-            <i id="bar" class="fa-solid fa-bars"></i>
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+                    <li><a class="nav-link" href="features.html">Features</a></li>
+                    <li><a class="nav-link" href="security.html">Security</a></li>
+                    <li><a class="nav-link" href="aboutus.html">About</a></li>
+                    <li><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="icon-open"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span><span class="icon-close"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
         </div>
     </header>
 
-    <!-- Hero page -->
-    <section class="hero gridSection">
-        <div class="sectionDesc">
-            <h1 class="headline">
-                Your Digital <span class="cryptoText">CRYPTO</span> Portfolio
-            </h1>
-            <p class="sub-headline">
-                NETAI is a Canadian cryptocurrency wallet platform with intelligent AI-powered trading. Deposit your funds, and our advanced algorithms work around the clock to optimize your portfolio growth. Manage your digital assets securely — all in Canadian dollars.
-            </p>
-            <div class="btnContainer">
-                <button class="btn btn1" onclick="window.location.href='#signup'">Get Started</button>
-                <button class="btn btn2" onclick="window.location.href='https://wallet.netainetwork.net'">Access Wallet <i class="fa-solid fa-arrow-right"></i></button>
-            </div>
-        </div>
-        <div class="sectionPic bouncepic" id="sectionPic">
-            <img src="./img/hero-image.png" alt="NETAI Dashboard">
-        </div>
-    </section>
+    <main id="main">
 
-    <!-- Supported Cryptocurrencies -->
-    <section>
-        <div class="carouselContainer">
-            <div class="eachCarousel eachCarouselBorder">
-                <img src="./img/bitcoin-icon.png" alt="Bitcoin">
-                <article class="carouselDesc">
-                    <h1 class="carouselTitle">Bitcoin</h1>
-                    <p class="carouselPara">The world's first cryptocurrency and digital gold</p>
-                    <div class="carouselPrice">
-                        <h3>CA$91,250</h3>
-                        <span class="rect"></span>
-                        <h3 class="carouselDiscount">+1.3%</h3>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="pill">Priced in Canadian dollars</span>
+                <h1>Crypto and Canadian dollars, in one wallet.</h1>
+                <p class="lede">Buy and sell Bitcoin, Ethereum, Tether and BNB in CAD. Lock your balance and let our AI trading system help grow your portfolio while you sleep. Withdraw by bank transfer, Interac or crypto anytime after your term ends.</p>
+                <div class="hero-ctas">
+                    <a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a class="btn btn-ghost btn-lg" href="features.html">Explore features</a>
+                </div>
+                <ul class="hero-points">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg> Withdrawals are reviewed before they&rsquo;re processed</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg> Published fees and limits, no hidden charges</li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg> Every balance change recorded in your history</li>
+                </ul>
+            </div>
+
+            <figure class="preview" aria-label="Illustration of the NETAI wallet dashboard">
+                <div class="preview-card" aria-hidden="true">
+                    <div class="preview-top"><span class="preview-label">Total portfolio value</span></div>
+                    <div class="preview-amount">CA$12,480.32</div>
+                    <div class="preview-split">
+                        <div><small>Available</small><strong>CA$3,240.00</strong></div>
+                        <div><small>Locked</small><strong>CA$4,000.00</strong></div>
+                        <div><small>Crypto</small><strong>CA$5,240.32</strong></div>
                     </div>
-                    <a href="https://bitcoin.org" target="_blank"><button class="btn carouselBtn">View Details</button></a>
-                </article>
-            </div>
-    
-            <div class="eachCarousel">
-                <img src="./img/ethereum-icon.png" alt="Ethereum">
-                <article class="carouselDesc">
-                    <h1 class="carouselTitle">Ethereum</h1>
-                    <p class="carouselPara">Programmable blockchain for smart contracts</p>
-                    <div class="carouselPrice">
-                        <h3>CA$2,615</h3>
-                        <span class="rect"></span>
-                        <h3 class="carouselDiscount">+0.8%</h3>
+                    <div class="asset-row"><span class="coin" style="--c:#F7931A">BTC</span><div class="asset-name"><strong>Bitcoin</strong><span>0.0300 BTC</span></div><span class="asset-value">CA$3,120.00</span></div>
+                    <div class="asset-row"><span class="coin" style="--c:#8DA0FF">ETH</span><div class="asset-name"><strong>Ethereum</strong><span>0.5000 ETH</span></div><span class="asset-value">CA$1,540.32</span></div>
+                    <div class="asset-row"><span class="coin" style="--c:#26A17B">USDT</span><div class="asset-name"><strong>Tether</strong><span>265.73 USDT</span></div><span class="asset-value">CA$380.00</span></div>
+                    <div class="lock-row">
+                        <div class="lock-row-top"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Locked for 60 days</span><span>CA$4,000.00</span></div>
+                        <div class="bar"><span></span></div>
                     </div>
-                    <a href="https://ethereum.org" target="_blank"><button class="btn carouselBtn">View Details</button></a>
-                </article>
+                </div>
+                <figcaption>Illustration with sample data. Not a real account.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="assets-title">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Supported assets</span>
+                <h2 id="assets-title">Four major cryptocurrencies, priced in CAD.</h2>
+                <p>Prices in the wallet are shown in Canadian dollars and refresh periodically, so they can lag live exchange prices.</p>
             </div>
-    
-            <div class="eachCarousel">
-                <img src="./img/tether-icon.png" alt="Tether">
-                <article class="carouselDesc">
-                    <h1 class="carouselTitle">Tether</h1>
-                    <p class="carouselPara">Stable coin pegged to the US dollar</p>
-                    <div class="carouselPrice">
-                        <h3>CA$1.43</h3>
-                        <span class="rect"></span>
-                        <h3 class="carouselDiscount">+0.17%</h3>
-                    </div>
-                    <a href="https://tether.to" target="_blank"><button class="btn carouselBtn">View Details</button></a>
-                </article>
+            <div class="asset-tiles">
+                <div class="asset-tile"><span class="coin" style="--c:#F7931A">BTC</span><div><strong>Bitcoin</strong><span>BTC</span></div></div>
+                <div class="asset-tile"><span class="coin" style="--c:#8DA0FF">ETH</span><div><strong>Ethereum</strong><span>ETH</span></div></div>
+                <div class="asset-tile"><span class="coin" style="--c:#26A17B">USDT</span><div><strong>Tether</strong><span>USDT</span></div></div>
+                <div class="asset-tile"><span class="coin" style="--c:#F3BA2F">BNB</span><div><strong>BNB</strong><span>BNB</span></div></div>
             </div>
         </div>
     </section>
 
-    <!-- Why Choose NETAI -->
-    <section class="gridSection">
-        <div class="sectionDesc processessDesc">
-            <h1 class="sectionHeader">AI-Powered Portfolio Growth</h1>
-            <p class="sectionPara">Our intelligent trading system works 24/7 to help grow your cryptocurrency holdings. Lock your funds and let our AI algorithms handle the rest.
-            </p>
-            <div class="eachProcesses">
-                <img src="./img/handshake-icon-white-line.svg" alt="AI Trading">
-                <div class="eachprocessesPara">
-                    <h1 class="processTitle">Automated Trading</h1>
-                    <p>
-                        Our AI analyzes market trends continuously and executes strategic trades on your behalf. Simply lock your funds and watch your portfolio work for you.
-                    </p>
-                </div>
+    <section class="section section--alt" aria-labelledby="features-title">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">What you can do</span>
+                <h2 id="features-title">Everything you need, in one place.</h2>
+                <p>A focused set of tools for buying crypto, setting funds aside and moving money out.</p>
             </div>
-            <div class="eachProcesses">
-                <img src="./img/cart-icon-white-line.svg" alt="Flexible">
-                <div class="eachprocessesPara">
-                    <h1 class="processTitle">Flexible Access</h1>
-                    <p>
-                        Your funds remain accessible. Withdraw your balance whenever you choose, with full transparency on all trading activity and returns.
-                    </p>
-                </div>
+            <div class="grid grid-3">
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div><h3>Trade in CAD</h3><p>Buy and sell supported cryptocurrencies with Canadian dollars. Your holdings and average cost are tracked for you.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>AI-powered growth</h3><p>Lock your balance and let our AI system work to help optimize portfolio performance while you sleep. Withdraw anytime after the term ends.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></div><h3>Withdraw your way</h3><p>Request withdrawals by bank transfer, Interac or crypto. Each request is reviewed before it&rsquo;s processed.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div><h3>Send to others</h3><p>Send money to another NETAI user by email, or request an external Interac or bank transfer.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Complete history</h3><p>Every purchase, sale, transfer and withdrawal is recorded. Filter by type and date range any time.</p></article>
+                <article class="card"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg></div><h3>Account controls</h3><p>Manage your notification preferences and change your password from your profile.</p></article>
             </div>
-        </div>
-        <div class="sectionPic bouncepic processesPic" id="sectionPic">
-            <img src="./img/chain-process-img.png" alt="NETAI AI Trading">
         </div>
     </section>
 
-    <!-- Markets -->
-    <section class="gridSection">
-        <div class="sectionDesc marketDesc">
-            <h1 class="sectionHeader">How It Works</h1>
-            <p class="sectionPara">NETAI combines secure wallet technology with intelligent trading algorithms to help grow your digital assets.
-            </p>
-            <div class="eachMarket">
-                <img src="./img/buy-icon-color.svg" alt="handshake">
+    <section class="section" aria-labelledby="how-title">
+        <div class="container">
+            <div class="section-head section-head--center">
+                <span class="kicker">How it works</span>
+                <h2 id="how-title">Up and running in three steps.</h2>
+            </div>
+            <ol class="steps">
+                <li><h3>Create your account</h3><p>Sign up with your email address and a password. It takes about a minute.</p></li>
+                <li><h3>Lock and grow</h3><p>Lock your balance for 30, 60 or 90 days. Our AI trading system works to help optimize your portfolio while you sleep.</p></li>
+                <li><h3>Track and withdraw</h3><p>Monitor everything in your transaction history, and request withdrawals anytime after your lock term ends.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="sec-title">
+        <div class="container split">
+            <div>
+                <span class="kicker">Security</span>
+                <h2 id="sec-title">Built to keep your account accountable.</h2>
+                <p class="lead">We keep security practical and verifiable. Here&rsquo;s what protects your account today.</p>
+                <ul class="checklist">
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Encrypted connection.</strong> Traffic between your device and NETAI is encrypted in transit.</span></li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Protected passwords.</strong> Stored as salted, one-way hashes, never in plain text.</span></li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Reviewed withdrawals.</strong> Withdrawals and external transfers are checked before they&rsquo;re processed.</span></li>
+                    <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Logged administration.</strong> Staff actions on accounts are recorded.</span></li>
+                </ul>
+                <p style="margin-top:28px"><a class="btn btn-ghost" href="security.html">How we protect your account <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+            </div>
+            <div class="split-visual">
+                <div class="panel">
+                    <div class="panel-title">Withdrawal request</div>
+                    <div class="row"><span>Method</span><strong>Interac</strong></div>
+                    <div class="row"><span>Amount</span><strong>CA$250.00</strong></div>
+                    <div class="row"><span>Fee</span><strong>CA$1.50</strong></div>
+                    <div class="row"><span>Status</span><strong style="color:var(--warn)">Pending review</strong></div>
+                    <p style="margin-top:14px;font-size:.8125rem;color:var(--dim)">Illustration with sample data. If a request is declined, the amount and fee are returned in full.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+
+    <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container">
+            <div class="cta-inner">
                 <div>
-                    <h1 class="marketTitle">Deposit & Lock</h1>
-                    <p class="darkPara">
-                        Add funds to your NETAI wallet and choose to lock them for AI-assisted trading. Set your preferred lock period and let the system start working.
-                    </p>
+                    <h2 id="cta-title">Ready to open your wallet?</h2>
+                    <p>Create an account in a minute and see how NETAI works.</p>
+                </div>
+                <div class="cta-actions">
+                    <a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a class="btn btn-ghost btn-lg" href="faq.html">Read the FAQ</a>
                 </div>
             </div>
-            <div class="eachMarket">
-                <img src="./img/trading-icon-color.svg" alt="handshake">
-                <div>
-                    <h1 class="marketTitle">AI Trading</h1>
-                    <p class="darkPara">
-                        Our advanced algorithms analyze market conditions and execute trades while you sleep. The system operates continuously to optimize portfolio performance.
-                    </p>
-                </div>
-            </div>
-            <div class="eachMarket">
-                <img src="./img/support-icon-color.svg" alt="handshake">
-                <div>
-                    <h1 class="marketTitle">Track Progress</h1>
-                    <p class="darkPara">
-                        Don’t worry if you’re new to crypto and digital 
-                        currencies – Skrill makes setting up a cryptocurrency 
-                        wallet easy.
-                    </p>
-                </div>
-            </div>
-            <div class="eachMarket">
-                <img src="./img/online-icon-color.svg" alt="handshake">
-                <div>
-                    <h1 class="marketTitle">Withdraw Anytime</h1>
-                    <p class="darkPara">
-                        Access your funds when needed. Withdraw your balance along with any returns earned during the lock period.
-                    </p>
-                </div>
-            </div>
-        </div>
-        <div class="sectionPic marketspicSection" id="sectionPic">
-           <h1 class="marketspicHeader">AI-POWERED</h1>
-            <div class="marketsPicContainer">
-                <div class="marketPic marketPic1">
-                    <img src="./img/persent-icon-white.svg" alt="">
-                    <article class="marketTitle">Growth</article>
-                </div>
-    
-                <div class="marketPic marketPic2">
-                    <img src="./img/bitcoin-icon-white.svg" alt="">
-                    <article class="marketTitle">Bitcoin</article>
-                </div>
-    
-                <div class="marketPic marketPic3">
-                    <img src="./img/ethereum-white-icon.svg" alt="">
-                    <article class="marketTitle">Ethereum</article>
-                </div>
-    
-                <div class="marketPic marketPic4">
-                    <img src="./img/handshake-icon-white.svg" alt="">
-                    <article class="marketTitle">Automated</article>
-                </div>
-            </div>
-            </div>
-    </section>
-
-    <!-- Dashboard -->
-    <section class="gridSection">
-        <div class="sectionDesc dashboardDesc">
-            <h1 class="sectionHeader">Grow While You Sleep</h1>
-            <p class="sectionPara">
-                With NETAI's AI trading system, your portfolio works around the clock. Lock your funds and let our intelligent algorithms handle market analysis and trading decisions.
-            </p>
-            <button class="btn" onclick="window.location.href='https://wallet.netainetwork.net'">Start Growing Now</button>
-        </div>
-
-        <div class="sectionPic dashboardPic">
-            <img src="./img/dashboard-dark.jpg" alt="">
-        </div>
-
-    </section>
-
-    <div class="fundSection">
-        <div class="sectionDesc">
-            <h1 class="sectionHeader">Platform Benefits</h1>
-            <p class="sectionPara">
-                NETAI offers a comprehensive solution for cryptocurrency management with intelligent automation features.
-            </p>
-            <div class="fundsContainer">
-                <div class="fund">
-                    <img src="./img/cryptocurrency-white-icon.svg" alt="cryptocurrency">
-                    <h1 class="fundType">AI-Powered Trading</h1>
-                    <p class="darkPara">
-                        Advanced algorithms that analyze market patterns and execute strategic trades on your behalf, working continuously.
-                    </p>
-                </div>
-
-                <div class="fund">
-                    <img src="./img/blockchain-white-icon.svg" alt="cryptocurrency">
-                    <h1 class="fundType">Secure Transactions</h1>
-                    <p class="darkPara">
-                        Bank-level encryption and security protocols protect your digital assets and transactions at all times.
-                    </p>
-                </div>
-
-                <div class="fund">
-                    <img src="./img/cryptocurrency-sell-white-icon.svg" alt="cryptocurrency">
-                    <h1 class="fundType">Flexible Withdrawals</h1>
-                    <p class="darkPara">
-                        Access your funds whenever needed. Your balance remains available for withdrawal along with any accumulated returns.
-                    </p>
-                </div>
-
-                <div class="fund">
-                    <img src="./img/cryptocurrency-card-white-icon.svg" alt="cryptocurrency">
-                    <h1 class="fundType">Performance Monitoring</h1>
-                    <p class="darkPara">
-                        Track your portfolio performance with detailed analytics. View trading history, returns, and growth metrics in real-time.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <section class="gridSection">
-        <div class="sectionDesc newsletterDesc">
-            <h1 class="sectionHeader">Stay Updated</h1>
-            <p class="sectionPara">
-                Subscribe to our newsletter for the latest cryptocurrency news, market insights, and NETAI updates.
-            </p>
-            <form action="#" class="newsletter">
-                <input type="email" name="" id="newsletter" placeholder="Enter your email address">
-                <button type="submit" class="btn primaryBtn">Subscribe</button>
-            </form>
-        </div>
-        <div class="sectionPic bouncepic newsletterPic">
-            <img src="./img/newsletter.png" alt="">
         </div>
     </section>
 
-    <footer>
-        <div class="joinSection">
-            <div class="joinDesc">
-                <h1 class="sectionHeader">Ready to Start?</h1>
-                <p class="sectionPara">
-                    Join NETAI today and take control of your cryptocurrency portfolio. Create your account and start managing your digital assets securely.
-                </p>
-            </div>
-            <button class="btn primaryBtn" onclick="window.location.href='https://wallet.netainetwork.net'">CREATE ACCOUNT</button>
-        </div>
 
-        <div class="footerlinksContainer">
-            <div class="footerAboutus">
-                <h2 class="logo-text" style="font-size: 1.5rem; font-weight: bold;">NETAI 🍁</h2>
-                <p class="darkPara">Your trusted Canadian cryptocurrency wallet platform. Manage your digital assets securely with bank-level protection and instant transfers.
-                </p>
-                <div class="footersociallinkContainer">
-                    <img class="sociallink" src="./img/fabook-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/twitter-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/inkedin-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/whatsapp-icon-white.svg" alt="">
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+                    <p>A Canadian-dollar crypto wallet. Buy and sell, lock balances and withdraw, all in one place.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Product</h2>
+                    <ul>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="security.html">Security</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="help.html">Help center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Company</h2>
+                    <ul>
+                        <li><a href="aboutus.html">About NETAI</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                        <li><a href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="terms.html">Terms of service</a></li>
+                        <li><a href="privacy.html">Privacy policy</a></li>
+                    </ul>
                 </div>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Company</h1>
-                <a href="./aboutus.html" class="eachLink">About NETAI</a>
-                <a href="./features.html" class="eachLink">Features</a>
-                <a href="./security.html" class="eachLink">Security</a>
-                <a href="./contact.html" class="eachLink">Contact Us</a>
+            <div class="footer-legal">
+                <p>Cryptocurrency values can rise and fall quickly, and you can lose some or all of your money. Nothing on this site is financial, investment or tax advice.</p>
+                <p>&copy; <span data-year>2026</span> NETAI. All rights reserved. Made in Canada.</p>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Support</h1>
-                <a href="./help.html" class="eachLink">Help Center</a>
-                <a href="./faq.html" class="eachLink">FAQ</a>
-                <a href="./terms.html" class="eachLink">Terms of Service</a>
-                <a href="./privacy.html" class="eachLink">Privacy Policy</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Cryptocurrencies</h1>
-                <a href="https://bitcoin.org" target="_blank" class="eachLink">Bitcoin (BTC)</a>
-                <a href="https://ethereum.org" target="_blank" class="eachLink">Ethereum (ETH)</a>
-                <a href="https://tether.to" target="_blank" class="eachLink">Tether (USDT)</a>
-                <a href="https://www.binance.com/en/bnb" target="_blank" class="eachLink">Binance Coin (BNB)</a>
-            </div>
-        </div>
-
-        <div class="footerCopyright">
-             <p>&copy; 2026 NETAI 🍁 - Your Digital Crypto Portfolio. All rights reserved. Made in Canada.</p>
         </div>
     </footer>
-    
 
-    <script src="./script.js"></script>
+    <script src="js/site.js" defer></script>
 </body>
 </html>

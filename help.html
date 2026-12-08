@@ -1,180 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Help Center - NETAI 🍁</title>
-    <link rel="stylesheet" href="./commonStyle.css">
-    <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/aa7454d09f.js" crossorigin="anonymous"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Help center | NETAI</title>
+    <meta name="description" content="Get started with NETAI and find help with trading, locked balances, withdrawals, fees and your account.">
+    <link rel="canonical" href="https://netainetwork.net/help.html">
+    <meta name="theme-color" content="#0A0D18">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NETAI">
+    <meta property="og:title" content="Help center | NETAI">
+    <meta property="og:description" content="Get started with NETAI and find help with trading, locked balances, withdrawals, fees and your account.">
+    <meta property="og:url" content="https://netainetwork.net/help.html">
+    <meta property="og:image" content="https://netainetwork.net/img/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/site.css?v=1">
 </head>
 <body>
-    <!-- Loading Animation -->
-    <div id="loadingOverlay" class="loading-overlay">
-        <div class="loading-spinner"></div>
-    </div>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <div id="logo">
-            <a href="./index.html">
-                <h2 class="logo-text">NETAI 🍁</h2>
-            </a>
-        </div>
-        <ul class="nav" id="nav">
-            <ul class="navLogo">
-                <a href="./index.html">
-                    <h2 class="logo-text">NETAI 🍁</h2>
-               </a>
-            </ul>
-            <li class="nav-link"><a href="./index.html">Home</a></li>
-            <li class="nav-link"><a href="./features.html">Features</a></li>
-            <li class="nav-link"><a href="./contact.html">Contact</a></li>
-            <li class="nav-link"><a href="https://wallet.netainetwork.net" target="_blank" class="wallet-link">Access Wallet</a></li>
-        </ul>
-        <div id="barContainer">
-            <i id="bar" class="fa-solid fa-bars"></i>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a class="nav-link" href="index.html">Home</a></li>
+                    <li><a class="nav-link" href="features.html">Features</a></li>
+                    <li><a class="nav-link" href="security.html">Security</a></li>
+                    <li><a class="nav-link" href="aboutus.html">About</a></li>
+                    <li><a class="nav-link" href="faq.html">FAQ</a></li>
+                    <li><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a class="btn btn-primary" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <span class="icon-open"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span><span class="icon-close"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span>
+            </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="gridSection">
-        <div class="sectionDesc aboutusDesc">
-            <h1 class="headline">Help Center</h1>
-            <p class="sub-headline">
-                Welcome to the NETAI Help Center. Find guides, tutorials, and support resources to make the most of your cryptocurrency experience.
-            </p>
-        </div>
-        <div class="sectionPic bouncepic aboutusPic" id="sectionPic">
-            <img src="./img/about-hero.png" alt="Help Center">
+    <main id="main">
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="kicker">Help center</span>
+            <h1>How can we help?</h1>
+            <p>A quick start guide, plus answers to the most common topics.</p>
         </div>
     </section>
 
-    <!-- Help Topics -->
-    <div class="services">
-        <h1 class="sectionHeader" style="text-align: center; margin-bottom: 2em;">Help Topics</h1>
-        
-        <div class="offers">
-            <div class="eachOffer">
-                <img src="./img/fast-forward-icon-white.svg" alt="Getting Started">
-                <div class="offerDesc">
-                    <h1>Getting Started Guide</h1>
-                    <p>Learn how to create your NETAI account, complete verification, and make your first deposit. Step-by-step instructions for new users.</p>
-                </div>
+    <section class="section">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Quick start</span>
+                <h2>Getting started with NETAI</h2>
             </div>
-
-            <div class="eachOffer">
-                <img src="./img/support-agent-icon-white.svg" alt="Account Management">
-                <div class="offerDesc">
-                    <h1>Account Management</h1>
-                    <p>Manage your profile settings, enable two-factor authentication, update notification preferences, and secure your account.</p>
-                </div>
-            </div>
-
-            <div class="eachOffer">
-                <img src="./img/progress-warning-icon-white.svg" alt="Trading">
-                <div class="offerDesc">
-                    <h1>Using AI Trading</h1>
-                    <p>Understand how to lock your funds, monitor trading activity, view performance metrics, and track your portfolio growth.</p>
-                </div>
-            </div>
-
-            <div class="eachOffer">
-                <img src="./img/handshake-icon-white.svg" alt="Deposits">
-                <div class="offerDesc">
-                    <h1>Deposits & Withdrawals</h1>
-                    <p>Learn how to deposit cryptocurrency to your wallet, initiate withdrawals, and understand processing times and requirements.</p>
-                </div>
-            </div>
-
-            <div class="eachOffer">
-                <img src="./img/cart-icon-white-line.svg" alt="Troubleshooting">
-                <div class="offerDesc">
-                    <h1>Troubleshooting</h1>
-                    <p>Find solutions to common issues including login problems, transaction errors, verification delays, and technical difficulties.</p>
-                </div>
-            </div>
-
-            <div class="eachOffer">
-                <img src="./img/cryptocurrency-white-icon.svg" alt="Contact Support">
-                <div class="offerDesc">
-                    <h1>Contact Support</h1>
-                    <p>Can't find what you're looking for? Our support team is available 24/7 to assist you with any questions or concerns.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Contact Support Section -->
-    <section class="gridSection" style="margin-top: 3em;">
-        <div class="sectionDesc dashboardDesc">
-            <h1 class="sectionHeader">Need Personal Assistance?</h1>
-            <p class="sectionPara">
-                Our dedicated support team is here to help you with any questions. Reach out via email, phone, or live chat.
-            </p>
-            <button class="btn" onclick="window.location.href='./contact.html'">Contact Support</button>
-        </div>
-
-        <div class="sectionPic dashboardPic">
-            <img src="./img/dashboard-dark.jpg" alt="Support">
+            <ol class="steps" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+                <li><h3>Create your account</h3><p>Open the wallet and sign up with your email address and a password.</p></li>
+                <li><h3>Review fees and limits</h3><p>See what applies to trades, withdrawals and transfers on the <a href="features.html#fees">Features page</a>.</p></li>
+                <li><h3>Trade or lock</h3><p>Buy supported cryptocurrencies in CAD, or lock a balance for 30, 60 or 90 days.</p></li>
+                <li><h3>Withdraw when ready</h3><p>Request a withdrawal by bank, Interac or crypto from your available balance.</p></li>
+            </ol>
+            <p style="margin-top:32px"><a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="joinSection">
-            <div class="joinDesc">
-                <h1 class="sectionHeader">Ready to Start?</h1>
-                <p class="sectionPara">
-                    Join NETAI today and take control of your cryptocurrency portfolio. Create your account and start managing your digital assets securely.
-                </p>
+    <section class="section section--alt" aria-labelledby="topics-title">
+        <div class="container">
+            <div class="section-head">
+                <span class="kicker">Browse by topic</span>
+                <h2 id="topics-title">Find an answer fast.</h2>
             </div>
-            <button class="btn primaryBtn" onclick="window.location.href='https://wallet.netainetwork.net'">CREATE ACCOUNT</button>
+            <div class="grid grid-3">
+                <a class="card" href="faq.html#general" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></div><h3>General</h3><p>What NETAI is, who can use it and which cryptocurrencies are supported.</p></a>
+                <a class="card" href="faq.html#fees" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="12" x2="12" y1="2" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Fees and limits</h3><p>What things cost and the minimum and maximum amounts.</p></a>
+                <a class="card" href="faq.html#locking" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><h3>Locked balances</h3><p>How locking works, how long it lasts and what to expect.</p></a>
+                <a class="card" href="faq.html#withdrawals" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></div><h3>Withdrawals and transfers</h3><p>How requests are reviewed and what happens if one is declined.</p></a>
+                <a class="card" href="faq.html#account" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></div><h3>Account and security</h3><p>Passwords, account safety and how to contact us.</p></a>
+                <a class="card" href="contact.html" style="text-decoration:none"><div class="icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m4.93 4.93 4.24 4.24"/><path d="m14.83 9.17 4.24-4.24"/><path d="m14.83 14.83 4.24 4.24"/><path d="m9.17 14.83-4.24 4.24"/></svg></div><h3>Contact support</h3><p>Can&rsquo;t find what you need? Send us a message.</p></a>
+            </div>
         </div>
+    </section>
 
-        <div class="footerlinksContainer">
-            <div class="footerAboutus">
-                <h2 class="logo-text" style="font-size: 1.5rem; font-weight: bold;">NETAI 🍁</h2>
-                <p class="darkPara">Your trusted Canadian cryptocurrency wallet platform. Manage your digital assets securely with bank-level protection and instant transfers.
-                </p>
-                <div class="footersociallinkContainer">
-                    <img class="sociallink" src="./img/fabook-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/twitter-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/inkedin-icon-white.svg" alt="">
-                    <img class="sociallink" src="./img/whatsapp-icon-white.svg" alt="">
+    </main>
+
+
+    <section class="cta-band" aria-labelledby="cta-title">
+        <div class="container">
+            <div class="cta-inner">
+                <div>
+                    <h2 id="cta-title">Ready to open your wallet?</h2>
+                    <p>Create an account in a minute and see how NETAI works.</p>
+                </div>
+                <div class="cta-actions">
+                    <a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                    <a class="btn btn-ghost btn-lg" href="faq.html">Read the FAQ</a>
                 </div>
             </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Company</h1>
-                <a href="./aboutus.html" class="eachLink">About NETAI</a>
-                <a href="./features.html" class="eachLink">Features</a>
-                <a href="./security.html" class="eachLink">Security</a>
-                <a href="./contact.html" class="eachLink">Contact Us</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Support</h1>
-                <a href="./help.html" class="eachLink">Help Center</a>
-                <a href="./faq.html" class="eachLink">FAQ</a>
-                <a href="./terms.html" class="eachLink">Terms of Service</a>
-                <a href="./privacy.html" class="eachLink">Privacy Policy</a>
-            </div>
-
-            <div class="footerlink">
-                <h1 class="linkTitle">Cryptocurrencies</h1>
-                <a href="https://bitcoin.org" target="_blank" class="eachLink">Bitcoin (BTC)</a>
-                <a href="https://ethereum.org" target="_blank" class="eachLink">Ethereum (ETH)</a>
-                <a href="https://tether.to" target="_blank" class="eachLink">Tether (USDT)</a>
-                <a href="https://www.binance.com/en/bnb" target="_blank" class="eachLink">Binance Coin (BNB)</a>
-            </div>
         </div>
+    </section>
 
-        <div class="footerCopyright">
-             <p>&copy; 2026 NETAI 🍁 - Your Digital Crypto Portfolio. All rights reserved. Made in Canada.</p>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
+                    <p>A Canadian-dollar crypto wallet. Buy and sell, lock balances and withdraw, all in one place.</p>
+                </div>
+                <div class="footer-col">
+                    <h2>Product</h2>
+                    <ul>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="security.html">Security</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="help.html">Help center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Company</h2>
+                    <ul>
+                        <li><a href="aboutus.html">About NETAI</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                        <li><a href="https://wallet.netainetwork.net" target="_blank" rel="noopener">Open wallet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="terms.html">Terms of service</a></li>
+                        <li><a href="privacy.html">Privacy policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-legal">
+                <p>Cryptocurrency values can rise and fall quickly, and you can lose some or all of your money. Nothing on this site is financial, investment or tax advice.</p>
+                <p>&copy; <span data-year>2026</span> NETAI. All rights reserved. Made in Canada.</p>
+            </div>
         </div>
     </footer>
-    
-    <script src="./script.js"></script>
+
+    <script src="js/site.js" defer></script>
 </body>
 </html>
