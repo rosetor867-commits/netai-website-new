@@ -20,11 +20,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/site.css?v=1">
+    <link rel="stylesheet" href="css/xmas.css?v=1"> <!-- data-xmas -->
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
+        <div class="xm-lights" aria-hidden="true"><i></i><i></i><i></i><i></i></div> <!-- data-xmas -->
         <div class="container header-inner">
             <a class="brand" href="index.html" aria-label="NETAI home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" focusable="false"><path d="M9 23V9l14 14V9" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="9" r="2.6" fill="#fff"/><circle cx="9" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="23" r="2.6" fill="#fff"/><circle cx="23" cy="9" r="2.6" fill="#FF6FA5" stroke="#fff" stroke-width="1"/></svg></span><span class="brand-name">NETAI</span></a>
 
@@ -49,6 +51,7 @@
     <main id="main">
 
     <section class="hero">
+        <div class="xm-orn" aria-hidden="true"><span style="left:2.5%;--len:70px;--c:#E0243A;--dur:4.2s"><b></b></span><span style="left:5.5%;--len:128px;--c:#2FD27A;--dur:5.1s"><b></b></span><span style="left:94.5%;--len:96px;--c:#FFD23F;--dur:4.7s"><b></b></span><span style="left:97.5%;--len:150px;--c:#4F6AFF;--dur:5.6s"><b></b></span></div> <!-- data-xmas -->
         <div class="container hero-grid">
             <div>
                 <span class="pill">🎄 AI Trading • Zero Effort Required</span>
@@ -85,6 +88,11 @@
                 <figcaption>Illustration with sample data. Not a real account.</figcaption>
             </figure>
         </div>
+    </section>
+
+    <section class="xm-ticker" aria-label="Live prices in Canadian dollars" hidden> <!-- data-xmas -->
+        <div class="xm-label"><span class="xm-live" aria-hidden="true"></span><span class="xm-label-text">Live prices in CAD</span></div>
+        <div class="xm-track" data-xm-ticker tabindex="0"><div class="xm-row"></div></div>
     </section>
 
     <section class="section" aria-labelledby="assets-title">
@@ -165,6 +173,15 @@
         </div>
     </section>
 
+    <section class="xm-drop" aria-labelledby="xm-drop-title"> <!-- data-xmas -->
+        <canvas aria-hidden="true"></canvas>
+        <div class="container xm-drop-inner">
+            <span class="kicker">🎁 Happy holidays</span>
+            <h2 id="xm-drop-title">Ready to open your wallet?</h2>
+            <a class="btn btn-primary btn-lg" href="https://wallet.netainetwork.net/register" target="_blank" rel="noopener">Sign up <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+    </section>
+
     </main>
 
 
@@ -224,5 +241,7 @@
     </footer>
 
     <script src="js/site.js" defer></script>
+    <button class="xm-snow-toggle" type="button" aria-pressed="true" aria-label="Toggle snowfall">❄</button> <!-- data-xmas -->
+    <script src="js/xmas.js" defer></script> <!-- data-xmas -->
 </body>
 </html>

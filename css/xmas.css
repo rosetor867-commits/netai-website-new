@@ -1,0 +1,88 @@
+/* ==========================================================================
+   NETAI Christmas theme. Loaded after site.css. Remove the <link>, the
+   <script> and the data-xmas blocks in index.html to switch it all off.
+   ========================================================================== */
+:root{--xm-red:#E0243A;--xm-green:#2FD27A;--xm-gold:#FFD23F}
+
+/* ---------- Santa hat on every logo ---------- */
+.brand-mark{position:relative;overflow:visible}
+.brand-mark::after{content:"";position:absolute;left:-9px;top:-17px;width:34px;height:30px;transform:rotate(-14deg);transform-origin:70% 100%;
+  background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 56%22%3E%3Cpath d=%22M8 40C9 20 22 6 40 8c9 1 15 7 18 15-6-4-13-4-18 1-3 3-4 8-4 12z%22 fill=%22%23e0243a%22/%3E%3Cpath d=%22M8 40C9 20 22 6 40 8c-12 4-20 14-22 32z%22 fill=%22%23b81529%22 opacity=%22.55%22/%3E%3Crect x=%224%22 y=%2236%22 width=%2242%22 height=%2213%22 rx=%226.5%22 fill=%22%23fff%22/%3E%3Crect x=%224%22 y=%2243%22 width=%2242%22 height=%226%22 rx=%223%22 fill=%22%23dfe4f2%22/%3E%3Ccircle cx=%2257%22 cy=%2224%22 r=%227.5%22 fill=%22%23fff%22/%3E%3Ccircle cx=%2255%22 cy=%2222%22 r=%222.6%22 fill=%22%23eef1fa%22/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35));pointer-events:none;z-index:2}
+
+/* ---------- String lights under the header ---------- */
+.xm-lights{position:absolute;left:0;right:0;bottom:-22px;height:34px;background-repeat:repeat-x;background-position:0 0;pointer-events:none;z-index:3}
+.xm-lights i{position:absolute;inset:0;background-repeat:repeat-x;background-position:0 0;filter:drop-shadow(0 0 5px var(--g,#fff));animation:xm-twinkle 2.6s ease-in-out infinite}
+@keyframes xm-twinkle{0%,100%{opacity:1}50%{opacity:.4}}
+.site-header{overflow:visible}
+.xm-lights{transition:opacity .3s ease}.site-header.is-scrolled .xm-lights{opacity:0}
+
+/* ---------- Festive glow + candy cane ---------- */
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(620px 380px at 88% 0,rgba(224,36,58,.16),transparent 62%),radial-gradient(540px 340px at 4% 95%,rgba(47,210,122,.12),transparent 62%)}
+.site-footer{position:relative}
+.site-footer::before{content:"";position:absolute;left:0;right:0;top:-1px;height:8px;background:repeating-linear-gradient(-45deg,#d62839 0 12px,#fff 12px 24px);opacity:.9}
+
+/* ---------- Snow on top of cards ---------- */
+.card,.asset-tile,.preview-card,.panel{position:relative}
+.card::before,.asset-tile::before,.preview-card::before,.panel::before{content:"";position:absolute;left:16px;right:16px;top:-7px;height:20px;pointer-events:none;z-index:1;
+  background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2256%22%20height=%2220%22%20viewBox=%220%200%2056%2020%22%3E%3Crect%20x=%220%22%20y=%220%22%20width=%2256%22%20height=%229%22%20fill=%22%23fff%22/%3E%3Ccircle%20cx=%228%22%20cy=%229%22%20r=%226%22%20fill=%22%23fff%22/%3E%3Ccircle%20cx=%2223%22%20cy=%229%22%20r=%224.2%22%20fill=%22%23fff%22/%3E%3Ccircle%20cx=%2237%22%20cy=%229%22%20r=%227.5%22%20fill=%22%23fff%22/%3E%3Ccircle%20cx=%2251%22%20cy=%229%22%20r=%224%22%20fill=%22%23fff%22/%3E%3C/svg%3E") 0 0/56px 20px repeat-x;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3));border-radius:6px 6px 0 0}
+.asset-tile::before{left:12px;right:12px;top:-6px;background-size:44px 16px}
+
+/* ---------- Hanging baubles (page edges, desktop only) ---------- */
+.xm-orn{position:absolute;inset:0 0 auto 0;height:0;pointer-events:none;z-index:2;display:none}
+.xm-orn span{position:absolute;top:-4px;width:40px;margin-left:-20px;height:var(--len);transform-origin:50% 0;animation:xm-sway var(--dur,4.6s) ease-in-out infinite alternate}
+.xm-orn span::before{content:"";position:absolute;left:50%;top:0;bottom:30px;width:1.5px;margin-left:-.75px;background:rgba(255,255,255,.4)}
+.xm-orn span::after{content:"";position:absolute;left:0;bottom:0;width:40px;height:40px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.85) 0 7%,transparent 22%),radial-gradient(circle at 50% 50%,var(--c) 55%,color-mix(in srgb,var(--c) 55%,#000) 100%);
+  box-shadow:0 8px 18px rgba(0,0,0,.35),0 0 18px color-mix(in srgb,var(--c) 40%,transparent)}
+.xm-orn span b{position:absolute;left:50%;bottom:36px;width:12px;height:9px;margin-left:-6px;border-radius:2px;background:#f1d27a;z-index:1}
+@keyframes xm-sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+@media(min-width:1280px){.xm-orn{display:block}}
+
+/* ---------- Snow canvas + toggle ---------- */
+.xm-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+.xm-snow-toggle{position:fixed;right:16px;bottom:16px;z-index:95;width:44px;height:44px;display:grid;place-items:center;padding:0;cursor:pointer;
+  color:#fff;font-size:1.25rem;line-height:1;background:rgba(18,23,48,.82);border:1px solid var(--border);border-radius:50%;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .15s,border-color .15s,opacity .15s}
+.xm-snow-toggle:hover{transform:scale(1.07);border-color:var(--primary-300)}
+.xm-snow-toggle[aria-pressed="false"]{opacity:.6}
+
+/* ---------- Live price ticker ---------- */
+.xm-ticker{position:relative;overflow:hidden;background:var(--bg-2);border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);display:flex;align-items:stretch}
+.xm-ticker[hidden]{display:none}
+.xm-label{flex:none;position:relative;z-index:2;display:flex;align-items:center;gap:10px;padding:0 20px 0 24px;background:var(--bg-2);font-size:.8125rem;font-weight:700;color:var(--text);white-space:nowrap;box-shadow:14px 0 18px -6px var(--bg-2)}
+.xm-live{width:9px;height:9px;border-radius:50%;background:var(--success);box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:xm-pulse 2s infinite}
+.xm-ticker.is-off .xm-live{background:var(--dim);animation:none}
+@keyframes xm-pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.xm-track{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 28px,#000 calc(100% - 40px),transparent)}
+.xm-row{display:flex;width:max-content;animation:xm-marquee 38s linear infinite}
+.xm-track:hover .xm-row,.xm-track:focus-within .xm-row{animation-play-state:paused}
+@keyframes xm-marquee{to{transform:translateX(-50%)}}
+.xm-item{display:inline-flex;align-items:center;gap:12px;height:72px;padding:0 30px;border-right:1px solid var(--border-soft);white-space:nowrap}
+.xm-item .coin{width:36px;height:36px}
+.xm-name{display:flex;flex-direction:column;line-height:1.25}.xm-name strong{font-size:.9375rem;color:var(--text)}.xm-name span{font-size:.75rem;color:var(--dim)}
+.xm-price{font-size:1rem;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums;min-width:7.2ch}
+.xm-chg{font-size:.8125rem;font-weight:700;font-variant-numeric:tabular-nums;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.06);color:var(--dim)}
+.xm-chg.up{color:#34D399;background:rgba(52,211,153,.12)}.xm-chg.down{color:#FF6B8A;background:rgba(255,107,138,.12)}
+.xm-item.is-wait .xm-price{opacity:.5}
+@media(prefers-reduced-motion:reduce){.xm-row{animation:none}.xm-track{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.xm-row>[aria-hidden="true"]{display:none}}
+@media(max-width:600px){.xm-label{padding:0 12px 0 16px}.xm-label .xm-label-text{display:none}.xm-item{padding:0 22px}}
+
+/* ---------- Falling coins sign-up section ---------- */
+.xm-drop{position:relative;overflow:hidden;border-top:1px solid var(--border-soft);border-bottom:1px solid var(--border-soft);
+  background:radial-gradient(700px 360px at 50% 0,rgba(224,36,58,.16),transparent 65%),radial-gradient(600px 320px at 90% 100%,rgba(79,106,255,.2),transparent 65%),var(--bg-2)}
+.xm-drop canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.xm-drop-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:84px;padding-bottom:230px;pointer-events:none}
+.xm-drop-inner h2{font-size:clamp(1.9rem,4.4vw,3.1rem);max-width:640px}
+.xm-drop-inner .kicker{margin-bottom:12px}
+.xm-drop-inner .btn{margin-top:28px;pointer-events:auto;box-shadow:0 10px 34px rgba(79,106,255,.45),0 0 0 6px rgba(255,255,255,.05)}
+@media(max-width:600px){.xm-drop-inner{padding-top:60px;padding-bottom:200px}}
+
+/* ---------- Respect reduced motion ---------- */
+@media(prefers-reduced-motion:reduce){.xm-lights i,.xm-orn span,.xm-live{animation:none}}
+/* generated bulb tiles */
+.xm-lights{background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cpath d=%22M0 5 Q20 26 40 5 Q60 26 80 5%22 fill=%22none%22 stroke=%22%232c3354%22 stroke-width=%222%22/%3E%3Cpath d=%22M80 5 Q100 26 120 5 Q140 26 160 5%22 fill=%22none%22 stroke=%22%232c3354%22 stroke-width=%222%22/%3E%3C/svg%3E")}
+.xm-lights i:nth-child(1){background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cg transform=%22translate%2820 17%29%22%3E%3Crect x=%22-3%22 y=%22-4%22 width=%226%22 height=%225%22 rx=%221%22 fill=%22%233a4168%22/%3E%3Cpath d=%22M-5 0 Q-6 11 0 12 Q6 11 5 0 Z%22 fill=%22%23ff3b4e%22/%3E%3Cellipse cx=%22-1.8%22 cy=%224%22 rx=%221.3%22 ry=%222.2%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/g%3E%3C/svg%3E");--g:#ff3b4e;animation-delay:0s}
+.xm-lights i:nth-child(2){background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cg transform=%22translate%2860 17%29%22%3E%3Crect x=%22-3%22 y=%22-4%22 width=%226%22 height=%225%22 rx=%221%22 fill=%22%233a4168%22/%3E%3Cpath d=%22M-5 0 Q-6 11 0 12 Q6 11 5 0 Z%22 fill=%22%23ffd23f%22/%3E%3Cellipse cx=%22-1.8%22 cy=%224%22 rx=%221.3%22 ry=%222.2%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/g%3E%3C/svg%3E");--g:#ffd23f;animation-delay:0.9s}
+.xm-lights i:nth-child(3){background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cg transform=%22translate%28100 17%29%22%3E%3Crect x=%22-3%22 y=%22-4%22 width=%226%22 height=%225%22 rx=%221%22 fill=%22%233a4168%22/%3E%3Cpath d=%22M-5 0 Q-6 11 0 12 Q6 11 5 0 Z%22 fill=%22%232fd27a%22/%3E%3Cellipse cx=%22-1.8%22 cy=%224%22 rx=%221.3%22 ry=%222.2%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/g%3E%3C/svg%3E");--g:#2fd27a;animation-delay:0.4s}
+.xm-lights i:nth-child(4){background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%2234%22 viewBox=%220 0 160 34%22%3E%3Cg transform=%22translate%28140 17%29%22%3E%3Crect x=%22-3%22 y=%22-4%22 width=%226%22 height=%225%22 rx=%221%22 fill=%22%233a4168%22/%3E%3Cpath d=%22M-5 0 Q-6 11 0 12 Q6 11 5 0 Z%22 fill=%22%234fa3ff%22/%3E%3Cellipse cx=%22-1.8%22 cy=%224%22 rx=%221.3%22 ry=%222.2%22 fill=%22%23fff%22 fill-opacity=%22.55%22/%3E%3C/g%3E%3C/svg%3E");--g:#4fa3ff;animation-delay:1.3s}
+.xm-drop{margin-bottom:36px}
