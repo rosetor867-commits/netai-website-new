@@ -9,7 +9,7 @@
     // ============================================
     
     // Facebook Pixel ID
-    const pixelId = '29205393119132477';
+    const pixelId = '1807174060570280';
     
     // Facebook Pixel Base Code
     !function(f,b,e,v,n,t,s)

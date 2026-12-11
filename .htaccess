@@ -1,0 +1,21 @@
+# CORS Configuration for Facebook Pixel Cross-Domain Tracking
+# Allows wallet.netainetwork.net to load pixel.js from netainetwork.net
+
+<FilesMatch "pixel\.js$">
+    Header set Access-Control-Allow-Origin "https://wallet.netainetwork.net"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type"
+    Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+
+# General security headers for all files
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+# Enable gzip compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
