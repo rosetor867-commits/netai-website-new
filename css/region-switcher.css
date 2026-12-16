@@ -1,5 +1,11 @@
 /* Region Switcher Styles */
 
+:root {
+    --region-accent: #FF6FA5;
+    --region-gradient-start: #18214A;
+    --region-gradient-end: #0A0D18;
+}
+
 .region-switcher {
     position: relative;
     display: inline-flex;
@@ -60,7 +66,7 @@
     border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
     padding: 6px;
-    min-width: 160px;
+    width: 160px; /* Fixed width */
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     opacity: 0;
     visibility: hidden;
@@ -100,6 +106,41 @@
     font-size: 20px;
 }
 
+/* Region-specific theming (index page only) */
+.region-ca .hero {
+    background-image: linear-gradient(160deg, var(--region-gradient-start) 0%, var(--region-gradient-end) 62%);
+}
+
+.region-us .hero {
+    background-image: linear-gradient(160deg, var(--region-gradient-start) 0%, var(--region-gradient-end) 62%);
+}
+
+.region-ca .btn-primary {
+    background: #FF6FA5;
+}
+
+.region-ca .btn-primary:hover {
+    background: #FF5A96;
+}
+
+.region-us .btn-primary {
+    background: #4F6AFF;
+}
+
+.region-us .btn-primary:hover {
+    background: #3E5AFF;
+}
+
+.region-ca .pill {
+    background: rgba(255, 111, 165, 0.15);
+    border: 1px solid rgba(255, 111, 165, 0.3);
+}
+
+.region-us .pill {
+    background: rgba(79, 106, 255, 0.15);
+    border: 1px solid rgba(79, 106, 255, 0.3);
+}
+
 /* Mobile styles */
 @media (max-width: 768px) {
     .region-switcher {
@@ -121,7 +162,7 @@
     
     .region-dropdown {
         right: 0;
-        min-width: 140px;
+        width: 140px; /* Fixed width for mobile */
     }
 }
 

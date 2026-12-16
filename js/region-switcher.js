@@ -18,7 +18,12 @@
             currency: 'CA$',
             currencySymbol: 'CA$',
             footer: 'Made in Canada',
-            minAmount: '10'
+            minAmount: '10',
+            logoSrc: 'img/logo-ca.png',
+            logoEmoji: '🇨🇦',
+            accentColor: '#FF6FA5', // Pink accent for Canada
+            gradientStart: '#18214A',
+            gradientEnd: '#0A0D18'
         },
         us: {
             name: 'USA',
@@ -26,7 +31,12 @@
             currency: 'US$',
             currencySymbol: '$',
             footer: 'Available in USA',
-            minAmount: '10'
+            minAmount: '10',
+            logoSrc: 'img/logo-us.png',
+            logoEmoji: '🇺🇸',
+            accentColor: '#4F6AFF', // Blue accent for USA
+            gradientStart: '#1A2347',
+            gradientEnd: '#0D1020'
         }
     };
     
@@ -130,6 +140,38 @@
         
         // Update inline currency in paragraphs (CA$ -> US$ or vice versa)
         updateInlineCurrency(region);
+        
+        // Apply region-specific theming (only on index page)
+        if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/') {
+            applyRegionTheming(region);
+        }
+    }
+    
+    // Apply region-specific theming
+    function applyRegionTheming(region) {
+        const data = regions[region];
+        
+        // Update logo accent color in SVG
+        const accentCircle = document.querySelector('.brand-mark circle[data-region-accent]');
+        if (accentCircle) {
+            accentCircle.setAttribute('fill', data.accentColor);
+        }
+        
+        // Update CSS custom properties for theming
+        document.documentElement.style.setProperty('--region-accent', data.accentColor);
+        document.documentElement.style.setProperty('--region-gradient-start', data.gradientStart);
+        document.documentElement.style.setProperty('--region-gradient-end', data.gradientEnd);
+        
+        // Add region class to body
+        document.body.classList.remove('region-ca', 'region-us');
+        document.body.classList.add(`region-${region}`);
+        
+        // Update logo with flag emoji
+        const brandNameEl = document.querySelector('.site-header .brand-name');
+        if (brandNameEl) {
+            const currentText = brandNameEl.textContent.replace(/🇨🇦|🇺🇸/g, '').trim();
+            brandNameEl.textContent = `${data.logoEmoji} ${currentText}`;
+        }
     }
     
     // Update inline currency mentions in text
