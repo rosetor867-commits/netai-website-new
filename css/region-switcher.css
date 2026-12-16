@@ -1,0 +1,132 @@
+/* Region Switcher Styles */
+
+.region-switcher {
+    position: relative;
+    display: inline-flex;
+    margin-right: 16px;
+}
+
+.region-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.region-toggle:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.region-toggle svg {
+    width: 14px;
+    height: 14px;
+    opacity: 0.7;
+    transition: transform 0.2s ease;
+}
+
+.region-toggle:hover svg {
+    opacity: 1;
+}
+
+.region-switcher.active .region-toggle svg {
+    transform: rotate(180deg);
+}
+
+.region-flag {
+    font-size: 18px;
+    line-height: 1;
+}
+
+.region-name {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+.region-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    background: #0E1222;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 6px;
+    min-width: 160px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.2s ease;
+    z-index: 1000;
+}
+
+.region-dropdown.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.region-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 14px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.region-option:hover {
+    background: rgba(79, 106, 255, 0.15);
+}
+
+.region-option .region-flag {
+    font-size: 20px;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    .region-switcher {
+        margin-right: 12px;
+    }
+    
+    .region-toggle {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+    
+    .region-name {
+        display: none;
+    }
+    
+    .region-flag {
+        font-size: 20px;
+    }
+    
+    .region-dropdown {
+        right: 0;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .region-toggle {
+        padding: 6px 8px;
+    }
+}
